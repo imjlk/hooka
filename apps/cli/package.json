@@ -1,5 +1,6 @@
 {
   "name": "@hooka/cli",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "bin": {

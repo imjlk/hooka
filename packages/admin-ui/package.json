@@ -1,5 +1,6 @@
 {
   "name": "@hooka/admin-ui",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "dependencies": {

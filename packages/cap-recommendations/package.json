@@ -1,5 +1,6 @@
 {
   "name": "@hooka/cap-recommendations",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "exports": "./src/index.ts",

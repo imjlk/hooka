@@ -407,3 +407,7 @@ docker pull ghcr.io/imjlk/hooka:cf-pages
 The token needs `read:packages`. In Coolify or other deployment platforms,
 configure the registry credentials first, then reference the same image tags
 from the compose example.
+
+## License
+
+[MIT](LICENSE) © imjlk

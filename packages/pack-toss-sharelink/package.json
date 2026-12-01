@@ -1,5 +1,6 @@
 {
   "name": "@hooka/pack-toss-sharelink",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "exports": {

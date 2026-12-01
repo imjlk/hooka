@@ -1,5 +1,6 @@
 {
   "name": "@hooka/pack-cloudflare",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "exports": "./src/index.ts",
