@@ -1,5 +1,6 @@
 {
   "name": "@hooka/server",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

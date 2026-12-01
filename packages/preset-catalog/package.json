@@ -1,5 +1,6 @@
 {
   "name": "@hooka/preset-catalog",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "exports": "./src/index.ts",

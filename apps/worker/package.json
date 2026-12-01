@@ -1,5 +1,6 @@
 {
   "name": "@hooka/worker",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

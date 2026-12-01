@@ -1,5 +1,6 @@
 {
   "name": "@hooka/run-store",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "exports": "./src/index.ts",
